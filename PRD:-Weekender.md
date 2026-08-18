@@ -16,7 +16,7 @@
 ## Related Documentation
 
 
-* [Tech Stack]()
+* [Tech Stack](https://github.com/spawnixx/Weekender/blob/main/README.md#built-with)
 * [MVP Features]()
 * [Mock Designs]()
 * [User Flow]()
