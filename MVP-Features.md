@@ -272,7 +272,7 @@ Weekender is ready for MVP release when:
 
 ## Related Documentation
 
-- [Product Requirements Document](Product-Requirements-Document)
+- [Product Requirements Document](https://github.com/spawnixx/Weekender/wiki/PRD:-Weekender)
 - [Tech Stack](Tech-Stack)
 - [Mock Designs](Mock-Designs)
 - [User Flow](User-Flow)
