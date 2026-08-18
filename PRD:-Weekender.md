@@ -15,7 +15,6 @@
 
 ## Related Documentation
 
-Use this PRD as the product-level source of truth. Detailed implementation notes, diagrams, and screenshots should remain on their dedicated wiki pages.
 
 * [Tech Stack]()
 * [MVP Features]()
