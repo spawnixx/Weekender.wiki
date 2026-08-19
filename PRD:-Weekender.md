@@ -6,7 +6,7 @@
 | ------------------- | -------------------------- |
 | Product             | Weekender                  |
 | Owner               | Gabriel Thornburgh         |
-| Status              | MVP in development         |
+| Status              | Polish and Deployment      |
 | Platform            | Responsive web application |
 | Target release      | Portfolio-ready MVP        |
 
