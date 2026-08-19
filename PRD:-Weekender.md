@@ -9,7 +9,6 @@
 | Status              | MVP in development         |
 | Platform            | Responsive web application |
 | Target release      | Portfolio-ready MVP        |
-| Last updated        | August 17, 2026            |
 
 > **TL;DR:** Weekender gives groups one place to discover or create local events, vote on proposals, and turn popular ideas into confirmed plans.
 
@@ -328,14 +327,6 @@ Weekender is ready for its portfolio release when:
 | A voting deadline passes                   | The event closes and additional votes are rejected.                           |
 | A Ticketmaster event is added twice        | The duplicate is rejected or handled idempotently.                            |
 | The Google Maps key is missing or rejected | Event details still load and the map shows a recoverable error state.         |
-
----
-
-## Revision History
-
-| Date            | Change                        | Author             |
-| --------------- | ----------------------------- | ------------------ |
-| August 17, 2026 | Initial Weekender PRD created | Gabriel Thornburgh |
 
 
 
