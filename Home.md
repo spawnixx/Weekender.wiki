@@ -1,1 +1,1 @@
-Welcome to the Weekender wiki!
+[Start Here](https://github.com/spawnixx/Weekender/wiki/PRD:-Weekender)
