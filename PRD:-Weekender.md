@@ -17,7 +17,7 @@
 
 * [Tech Stack](Tech-Stack)
 * [MVP Features](MVP-Features)
-* [Mock Designs](Mock-Designs)
+* [Design & UI](Design-&_UI)
 * [User Flow](User-Flow)
 * [Data Structures](Data-Structures)
 * [API Design](API-Design)
