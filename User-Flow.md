@@ -1,6 +1,6 @@
 # User Flow
 
-[Home](Home) · [Product Requirements](Product-Requirements-Document) · [Mock Designs](Mock-Designs) · [API Design](API-Design)
+[Home](Home) · [Product Requirements](Product-Requirements-Document) · [Design & UI](Design-&-UI) · [API Design](API-Design)
 
 ## Flow Diagram
 
